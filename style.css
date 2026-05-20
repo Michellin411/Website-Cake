@@ -1,0 +1,34 @@
+
+body{
+  font-family: Arial, sans-serif;
+  background-color: #fff5f7;
+}
+
+.bg-pink{
+  background-color: #ff69b4;
+}
+
+.hero{
+  height: 90vh;
+  background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),
+  url('https://images.unsplash.com/photo-1559622214-f8a9850965bb?q=80&w=1200');
+  background-size: cover;
+  background-position: center;
+}
+
+.card{
+  border: none;
+  border-radius: 20px;
+}
+
+.card img{
+  height: 220px;
+  object-fit: cover;
+}
+.profile-img{
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 5px solid #ff69b4;
+}
